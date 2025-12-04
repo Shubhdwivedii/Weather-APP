@@ -1,0 +1,265 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Merriweather Sans", sans-serif;
+}
+
+:root {
+    --colorDark1: #112d4e;
+    --colorDark2: #3f72af;
+    --colorLight1: #dbe2ef;
+    --colorLight2: #f9f7f7;
+}
+
+.wrapper{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    color: var(--colorLight2);
+    background-color: #112d4e;
+    background-image: linear-gradient(160deg, #112d4e 0%, #3f72af 100%);
+}
+
+h1{
+    text-align: center;
+    margin-block: 2rem;
+    word-spacing: 2px;
+    letter-spacing: 1.75px;
+    text-transform: uppercase;
+}
+
+.tabs{
+    color: var(--colorLight2);
+    width: 90%;
+    max-width: 550px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 2rem;
+}
+
+.tab{
+    cursor: pointer;
+    padding: 5px 8px;
+    letter-spacing: 1.75px;
+    text-transform: capitalize;
+    font-size: 0.875rem;
+}
+
+.tab.current-tab{
+    background-color: rgba(229, 226, 239, 0.5);
+    border-radius: 4px;
+}
+
+.wetherContainer{
+    margin-block: 4rem;
+}
+
+.btn{
+    all: unset;
+    font-size: 0.85rem;
+    background-color: var(--colorDark2);
+    border-radius: 5px;
+    padding: 10px 30px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.subContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    max-width: 1000px;
+    width: 90%;
+}
+
+.form-container{
+    max-width: 550px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+    gap: 0 10px;
+    display: none;
+}
+
+.form-container.active{
+    display: flex;
+}
+
+.form-container input{
+    all: unset;
+    width: calc(100% - 80px);
+    height: 40px;
+    border-radius: 10px;
+    padding: 0 20px;
+    background-color: rgba(219, 226, 239, 0.5);
+}
+
+.form-container input:focus{
+    outline: 3px solid rgba(255, 255, 255, 0.7);
+}
+
+.form-container input::placeholder{
+    color: var(--colorLight1);
+    font-size: large;
+}
+
+.form-container .btn{
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: unset;
+    border-radius: 100%;    
+}
+
+.form-container .btn img{
+    object-fit: contain;
+}
+
+.locationAccess{
+    display: none;
+}
+
+.locationAccess.active{
+    display: flex;
+}
+
+.locationAccess img{
+    margin-bottom: 1.5rem;
+}
+
+.locationAccess p:first-of-type{
+    text-align: center;
+    font-size: 1.75rem;
+    font-weight: 600;
+}
+
+.locationAccess p:last-of-type{
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 300;
+    margin-top: 0.75rem;
+    margin-bottom: 1.75rem;
+    letter-spacing: 0.75px;
+}
+
+.loading-Container{
+    display: none;
+}
+
+.loading-container.active{
+    display: flex;
+}
+
+.loading-container p{
+    text-transform: uppercase;
+}
+
+.user-info-container{
+    display: none;
+}
+
+.user-info-container.active{
+    display: flex;
+}
+
+.user-info-container p{
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.user-info-container img{
+    height: 70px;
+    width: 70px;
+}
+
+.name{
+    display: flex;
+    gap: 0 0.5rem;
+    margin-bottom: 0.7rem;
+    align-items: center;
+}
+
+.name img{
+    height: 30px;
+    width: 30px;
+    object-fit: contain;
+}
+
+.user-info-container p[weatherTemp]{
+    font-size: 2.25rem;
+    font-weight: 700;
+}
+
+.user-info-container .weatherType{
+    text-transform: capitalize;
+    font-size:  1.2rem;
+}
+
+.weatherCards{
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    margin: 1.6rem auto 0;
+    gap: 10px 20px;
+    flex-wrap: wrap;
+}
+
+.parameters{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 200px;
+    width: 30%;
+    padding: 0.8rem;
+    background-color: rgba(219, 226, 239, 0.5);
+    gap: 5px 0;
+}
+
+.parameters p{
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-size: 600;
+}
+
+.parameters img{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+}
+
+.parameterValue{
+    font-size: 0.8rem;
+    font-weight: 200;
+}
+
+.errorContainer{
+    display: none;
+}
+
+.errorContainer.active{
+    display: flex;
+    gap: 1rem 0;
+}
+
+.errorContainer p{
+    text-align: center;
+}
+
+.errorContainer img{
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}

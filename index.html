@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="index.js" defer></script>
+
+</head>
+<body>
+    
+    <div class="wrapper">
+       
+        <h1>WEATHER APP</h1>
+
+        <div class="tabs">
+            <p id="wTab" class="tab">Your Weather</p>
+            <p id="sTab" class="tab">Search Weather</p>
+        </div>
+
+        <div class="wetherContainer">
+            <!-- GRANT Access PAGE-->
+            <div class="locationAccess subContainer">
+                <img src="./Images/location.png" alt="location" class="locateImg" height="80" width="80" loading="lazy">
+
+                <p>Grant Location Access</p>
+
+                <p>Allow access to get weather information</p>
+
+                <button class="btn" grant-Access>GRANT ACCESS</button>
+            </div>
+
+            <!-- search Form form container -->
+            <form class="form-container">
+                <input type="text" search-Input placeholder="Search for city...">
+                <button type="submit" class="btn">
+                    <img src="./Images/search.png" alt="searchIcon" width="20" height="20" loading="lazy">
+                </button>
+            </form>
+
+            <!-- Loading Screen Container -->
+            <div class="loading-Container subContainer">
+                <img src="./Images/loading.gif" alt="loading" width="150" height="150">
+                <p>Loading</p>
+            </div>
+
+         <!-- Weather Info -->
+
+            <div class="user-info-container subContainer">
+                <div class="name">
+                    <p class="cityName"></p>
+                    <img class="countryIcon">
+                </div>
+
+                <p class="weatherType"></p>
+                <img weatherIcon>
+                <p weatherTemp></p>
+
+                <div class="weatherCards">
+                    <div class="parameters">
+                        <img src="./Images/wind.png" alt="wind">
+                        <p>WINDSPEED</p>
+                        <P class="parameterValue" data-windspeed ></P>
+                    </div>  
+                    <div class="parameters">
+                        <img src="./Images/humidity.png" alt="wind">
+                        <p>HUMIDITY</p>
+                        <P class="parameterValue" data-humidity ></P>
+                    </div>
+                    <div class="parameters">
+                        <img src="./Images/cloud.png" alt="wind">
+                        <p>CLOUD</p>
+                        <P class="parameterValue" data-clouds ></P>
+                    </div>
+                </div>
+            </div>
+            <!-- Error Container -->
+            <div class="errorContainer subContainer">
+                <img src="./Images/not-found.png" alt="notFound" errorImg>
+                <p errorText></p>
+            </div>
+        </div>   
+    </div>
+</body>
+</html>
